@@ -1,7 +1,9 @@
 jq.snow.js代码
 
 
-(function($){$.fn.snow = function(options){
+(function($){
+
+$.fn.snow = function(options){
 	
 			var $flake 			= $('<div id="snowbox" />').css({'position': 'absolute', 'top': '-50px'}).html('&#10052;'),
 				documentHeight 	= $(document).height(),
